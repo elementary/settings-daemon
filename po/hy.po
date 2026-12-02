@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: extra\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-10-13 17:09+0000\n"
-"PO-Revision-Date: 2026-11-09 21:04+0000\n"
+"PO-Revision-Date: 2026-12-03 20:04+0000\n"
 "Last-Translator: Davit Yedigaryan <davit.yedigaryan.1993@gmail.com>\n"
 "Language-Team: Armenian <https://l10n.elementaryos.org/projects/desktop/"
 "settings-daemon/hy/>\n"
@@ -130,27 +130,27 @@ msgstr "Չմաքրել «Ներբեռնումներ» պանակը, եթե այ�
 msgid "Firmware Update Available"
 msgid_plural "Firmware Updates Available"
 msgstr[0] "Հասանելի է միկրոծրագրի թարմացում"
-msgstr[1] "Հասանելի է միկրոծրագրի թարմացում"
+msgstr[1] "Հասանելի են միկրոծրագրի թարմացումներ"
 
 #: src/Application.vala:175
 #, c-format
 msgid "%u update is available for your hardware"
 msgid_plural "%u updates are available for your hardware"
 msgstr[0] "Ձեր սարքավորման համար հասանելի է %u թարմացում"
-msgstr[1] "Ձեր սարքավորման համար հասանելի է %u թարմացում"
+msgstr[1] "Ձեր սարքավորման համար հասանելի են %u թարմացումներ"
 
 #: src/Backends/UbuntuDrivers.vala:174
 msgid "Driver Available"
 msgid_plural "Drivers Available"
-msgstr[0] "Սարքավարման ծրագիր հասանելի է"
-msgstr[1] "Սարքավարման ծրագիր հասանելի է"
+msgstr[0] "Սարքավարման ծրագիրը հասանելի է"
+msgstr[1] "Հասանելի են սարքավարման ծրագրեր"
 
 #: src/Backends/UbuntuDrivers.vala:176
 #, c-format
 msgid "%u driver is available for your hardware"
 msgid_plural "%u drivers are available for your hardware"
 msgstr[0] "Ձեր սարքավորման համար հասանելի է %u սարքավարման ծրագիր"
-msgstr[1] "Ձեր սարքավորման համար հասանելի է %u սարքավարման ծրագիր"
+msgstr[1] "Ձեր սարքավորման համար հասանելի են %u սարքավարման ծրագրեր"
 
 #: src/Backends/UbuntuDrivers.vala:248
 #: src/Backends/SystemUpdate/PackageKit.vala:182
