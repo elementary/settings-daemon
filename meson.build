@@ -1,6 +1,6 @@
 project('io.elementary.settings-daemon',
     'c', 'vala',
-    version: '8.6.0',
+    version: '9.0.0',
     license: 'GPL3',
     meson_version: '>=0.59.0'
 )
