@@ -32,6 +32,22 @@
   <update_contact>contact_at_elementary.io</update_contact>
 
   <releases>
+    <release version="9.0.0" date="2026-12-07" urgency="medium">
+      <description>
+        <p>Improvements:</p>
+        <ul>
+          <li>Add support for Reduced Motion and Contrast settings</li>
+          <li>Handle updates on systems that use Sysupdate</li>
+          <li>Add a gsettings interface for accent color</li>
+          <li>Updated translations</li>
+        </ul>
+      </description>
+      <issues>
+        <issue url="https://github.com/elementary/settings-daemon/issues/233">Panel stuck on "Restart to install pending updates" when no offline update is available</issue>
+        <issue url="https://github.com/elementary/settings-daemon/issues/236">systemd SystemUpdates trigger: ConditionACPower can cause no checking for updates for a long time</issue>
+      </issues>
+    </release>
+
     <release version="8.5.0" date="2026-01-27" urgency="medium">
       <description>
         <p>Improvements:</p>
