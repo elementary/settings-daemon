@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: extra\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-13 17:09+0000\n"
+"POT-Creation-Date: 2026-12-07 22:40+0000\n"
 "PO-Revision-Date: 2026-09-07 10:02+0000\n"
 "Last-Translator: Chairul Akmal <chairulakmal@protonmail.com>\n"
 "Language-Team: Indonesian <https://l10n.elementaryos.org/projects/desktop/"
@@ -40,71 +40,85 @@ msgid "elementary, Inc."
 msgstr "elementary, Inc."
 
 #: data/settings-daemon.metainfo.xml.in:37
-#: data/settings-daemon.metainfo.xml.in:51
-#: data/settings-daemon.metainfo.xml.in:64
-#: data/settings-daemon.metainfo.xml.in:76
-#: data/settings-daemon.metainfo.xml.in:89
-#: data/settings-daemon.metainfo.xml.in:108
+#: data/settings-daemon.metainfo.xml.in:53
+#: data/settings-daemon.metainfo.xml.in:67
+#: data/settings-daemon.metainfo.xml.in:80
+#: data/settings-daemon.metainfo.xml.in:92
+#: data/settings-daemon.metainfo.xml.in:105
 #: data/settings-daemon.metainfo.xml.in:124
-#: data/settings-daemon.metainfo.xml.in:142
-#: data/settings-daemon.metainfo.xml.in:170
-#: data/settings-daemon.metainfo.xml.in:190
+#: data/settings-daemon.metainfo.xml.in:140
+#: data/settings-daemon.metainfo.xml.in:158
+#: data/settings-daemon.metainfo.xml.in:186
+#: data/settings-daemon.metainfo.xml.in:206
 msgid "Improvements:"
 msgstr "Peningkatan:"
 
 #: data/settings-daemon.metainfo.xml.in:39
-#: data/settings-daemon.metainfo.xml.in:53
-#: data/settings-daemon.metainfo.xml.in:66
-#: data/settings-daemon.metainfo.xml.in:78
-#: data/settings-daemon.metainfo.xml.in:110
+msgid "Add support for Reduced Motion and Contrast settings"
+msgstr ""
+
+#: data/settings-daemon.metainfo.xml.in:40
+msgid "Handle updates on systems that use Sysupdate"
+msgstr ""
+
+#: data/settings-daemon.metainfo.xml.in:41
+msgid "Add a gsettings interface for accent color"
+msgstr ""
+
+#: data/settings-daemon.metainfo.xml.in:42
+#: data/settings-daemon.metainfo.xml.in:55
+#: data/settings-daemon.metainfo.xml.in:69
+#: data/settings-daemon.metainfo.xml.in:82
+#: data/settings-daemon.metainfo.xml.in:94
 #: data/settings-daemon.metainfo.xml.in:126
-#: data/settings-daemon.metainfo.xml.in:144
-#: data/settings-daemon.metainfo.xml.in:172
-#: data/settings-daemon.metainfo.xml.in:192
+#: data/settings-daemon.metainfo.xml.in:142
+#: data/settings-daemon.metainfo.xml.in:160
+#: data/settings-daemon.metainfo.xml.in:188
+#: data/settings-daemon.metainfo.xml.in:208
 msgid "Updated translations"
 msgstr "Terjemahan diperbarui"
 
-#: data/settings-daemon.metainfo.xml.in:91
+#: data/settings-daemon.metainfo.xml.in:107
 msgid "Progress indicators were added to the system update"
 msgstr "Indikator kemajuan ditambahkan ke pembaruan sistem"
 
-#: data/settings-daemon.metainfo.xml.in:92
+#: data/settings-daemon.metainfo.xml.in:108
 msgid "Get correct total size for system updates"
 msgstr "Dapatkan ukuran total yang benar untuk pembaruan sistem"
 
-#: data/settings-daemon.metainfo.xml.in:104
 #: data/settings-daemon.metainfo.xml.in:120
 #: data/settings-daemon.metainfo.xml.in:136
-#: data/settings-daemon.metainfo.xml.in:165
-#: data/settings-daemon.metainfo.xml.in:184
+#: data/settings-daemon.metainfo.xml.in:152
+#: data/settings-daemon.metainfo.xml.in:181
+#: data/settings-daemon.metainfo.xml.in:200
 msgid "New features:"
 msgstr "Fitur baru:"
 
-#: data/settings-daemon.metainfo.xml.in:106
+#: data/settings-daemon.metainfo.xml.in:122
 msgid "Don't automatically download updates on a metered network"
 msgstr "Jangan unduh pembaruan secara otomatis pada jaringan berkuota"
 
-#: data/settings-daemon.metainfo.xml.in:122
+#: data/settings-daemon.metainfo.xml.in:138
 msgid "Option to restart or shutdown without installing updates"
 msgstr "Opsi untuk memulai ulang atau mematikan tanpa memasang pembaruan"
 
-#: data/settings-daemon.metainfo.xml.in:138
+#: data/settings-daemon.metainfo.xml.in:154
 msgid "Handle operating system updates, including automatic updates"
 msgstr "Tangani pembaruan sistem operasi, termasuk pembaruan otomatis"
 
-#: data/settings-daemon.metainfo.xml.in:139
+#: data/settings-daemon.metainfo.xml.in:155
 msgid "Handle driver installation"
 msgstr "Tangani pemasangan driver"
 
-#: data/settings-daemon.metainfo.xml.in:140
+#: data/settings-daemon.metainfo.xml.in:156
 msgid "Move the AccentColorManager from the window manager to here"
 msgstr "Pindahkan AccentColorManager dari manajer jendela ke sini"
 
-#: data/settings-daemon.metainfo.xml.in:167
+#: data/settings-daemon.metainfo.xml.in:183
 msgid "Provide accent colors on the settings portal"
 msgstr "Sediakan warna aksen pada portal pengaturan"
 
-#: data/settings-daemon.metainfo.xml.in:168
+#: data/settings-daemon.metainfo.xml.in:184
 #, fuzzy
 #| msgid ""
 #| "Sync font, mouse, keyboard, nightlight, and some accessibility settings "
@@ -116,15 +130,15 @@ msgstr ""
 "Sinkronkan huruf, tetikus, papan ketik, cahaya malam, dan beberapa "
 "pengaturan aksesibilitas ke layar Masuk &amp; Kunci"
 
-#: data/settings-daemon.metainfo.xml.in:186
+#: data/settings-daemon.metainfo.xml.in:202
 msgid "Add First day of the week setting"
 msgstr "Tambah pengaturan Hari pertama dalam sepekan"
 
-#: data/settings-daemon.metainfo.xml.in:187
+#: data/settings-daemon.metainfo.xml.in:203
 msgid "Add left-handed mouse click setting"
 msgstr "Tambah pengaturan klik tetikus kidal"
 
-#: data/settings-daemon.metainfo.xml.in:188
+#: data/settings-daemon.metainfo.xml.in:204
 msgid "Don't Housekeep Downloads if it's also Home"
 msgstr "Jangan Bersihkan Unduhan jika juga merupakan Folder Beranda"
 
