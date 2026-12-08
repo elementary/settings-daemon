@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: extra\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-07 22:40+0000\n"
-"PO-Revision-Date: 2026-10-20 21:04+0000\n"
+"PO-Revision-Date: 2026-12-09 20:04+0000\n"
 "Last-Translator: Ryo Nakano <ryonakaknock3@gmail.com>\n"
 "Language-Team: Japanese <https://l10n.elementaryos.org/projects/desktop/"
 "settings-daemon/ja/>\n"
@@ -55,15 +55,15 @@ msgstr "改善点:"
 
 #: data/settings-daemon.metainfo.xml.in:39
 msgid "Add support for Reduced Motion and Contrast settings"
-msgstr ""
+msgstr "“視覚効果を減らす”と“コントラスト”の設定に対応"
 
 #: data/settings-daemon.metainfo.xml.in:40
 msgid "Handle updates on systems that use Sysupdate"
-msgstr ""
+msgstr "Sysupdate を使用するシステム上でのアップデートに対応"
 
 #: data/settings-daemon.metainfo.xml.in:41
 msgid "Add a gsettings interface for accent color"
-msgstr ""
+msgstr "アクセントカラー用の GSettings インターフェースを追加"
 
 #: data/settings-daemon.metainfo.xml.in:42
 #: data/settings-daemon.metainfo.xml.in:55
