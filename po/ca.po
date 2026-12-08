@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: extra\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-07 22:40+0000\n"
-"PO-Revision-Date: 2026-10-15 08:03+0000\n"
+"PO-Revision-Date: 2026-12-08 15:59+0000\n"
 "Last-Translator: David M <rbndavid@gmail.com>\n"
 "Language-Team: Catalan <https://l10n.elementaryos.org/projects/desktop/"
 "settings-daemon/ca/>\n"
@@ -55,15 +55,15 @@ msgstr "Millores:"
 
 #: data/settings-daemon.metainfo.xml.in:39
 msgid "Add support for Reduced Motion and Contrast settings"
-msgstr ""
+msgstr "Afegeix suport per a la configuració de moviment reduït i contrast"
 
 #: data/settings-daemon.metainfo.xml.in:40
 msgid "Handle updates on systems that use Sysupdate"
-msgstr ""
+msgstr "Gestiona les actualitzacions en sistemes que usen Sysupdate"
 
 #: data/settings-daemon.metainfo.xml.in:41
 msgid "Add a gsettings interface for accent color"
-msgstr ""
+msgstr "Afegeix una interfície de gsettings per al color d'accentuació"
 
 #: data/settings-daemon.metainfo.xml.in:42
 #: data/settings-daemon.metainfo.xml.in:55
