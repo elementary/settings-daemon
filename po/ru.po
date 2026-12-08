@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: extra\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-07 22:40+0000\n"
-"PO-Revision-Date: 2026-10-22 02:35+0000\n"
+"PO-Revision-Date: 2026-12-09 20:04+0000\n"
 "Last-Translator: кубик круглый <megarainbow29@gmail.com>\n"
 "Language-Team: Russian <https://l10n.elementaryos.org/projects/desktop/"
 "settings-daemon/ru/>\n"
@@ -56,15 +56,15 @@ msgstr "Улучшения:"
 
 #: data/settings-daemon.metainfo.xml.in:39
 msgid "Add support for Reduced Motion and Contrast settings"
-msgstr ""
+msgstr "Добавлена поддержка параметров уменьшения анимаций и контраста"
 
 #: data/settings-daemon.metainfo.xml.in:40
 msgid "Handle updates on systems that use Sysupdate"
-msgstr ""
+msgstr "Поддержка обновлений на системах, использующих Sysupdate"
 
 #: data/settings-daemon.metainfo.xml.in:41
 msgid "Add a gsettings interface for accent color"
-msgstr ""
+msgstr "Добавлен gsettings-интерфейс для акцентных цветов"
 
 #: data/settings-daemon.metainfo.xml.in:42
 #: data/settings-daemon.metainfo.xml.in:55
