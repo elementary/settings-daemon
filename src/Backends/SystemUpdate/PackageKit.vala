@@ -14,7 +14,7 @@ public class SettingsDaemon.Backends.PackageKit : Object, SystemUpdateProvider {
     private UpdateDetails update_details;
 
     private Pk.Task task;
-    private Pk.PackageSack? available_updates = null;
+    private string[] available_update_ids = {};
     private GLib.Cancellable cancellable;
     private GLib.FileMonitor? prepared_update_monitor = null;
 
@@ -88,7 +88,8 @@ public class SettingsDaemon.Backends.PackageKit : Object, SystemUpdateProvider {
         }
 
         try {
-            available_updates = (yield task.get_updates_async (Pk.Filter.NONE, null, progress_callback)).get_package_sack ();
+            available_update_ids = {};
+            var available_updates = (yield task.get_updates_async (Pk.Filter.NONE, null, progress_callback)).get_package_sack ();
 
             settings.set_int64 ("last-refresh-time", new DateTime.now_utc ().to_unix ());
 
@@ -117,6 +118,11 @@ public class SettingsDaemon.Backends.PackageKit : Object, SystemUpdateProvider {
                 package_ids += package.get_id ();
             }
 
+            if (package_ids.length == 0) {
+                update_state (UP_TO_DATE);
+                return;
+            }
+
             uint64 package_total_size = 0;
             var results = yield task.get_details_async (package_ids, null, progress_callback);
             var details = results.get_details_array ();
@@ -124,6 +130,7 @@ public class SettingsDaemon.Backends.PackageKit : Object, SystemUpdateProvider {
                 package_total_size += detail.get_size ();
             }
 
+            available_update_ids = package_ids;
             update_details = {
                 package_names,
                 package_total_size,
@@ -171,7 +178,7 @@ public class SettingsDaemon.Backends.PackageKit : Object, SystemUpdateProvider {
         update_state (DOWNLOADING);
 
         try {
-            var results = yield task.update_packages_async (available_updates.get_ids (), cancellable, progress_callback);
+            var results = yield task.update_packages_async (available_update_ids, cancellable, progress_callback);
 
             if (results.get_exit_code () == CANCELLED) {
                 debug ("Updates were cancelled");
