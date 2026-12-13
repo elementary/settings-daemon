@@ -68,7 +68,7 @@ public class SettingsDaemon.Backends.ApplicationShortcuts : Object {
 
         Bus.get_proxy.begin<DesktopIntegration> (
             BusType.SESSION,
-            "org.pantheon.gala", "/org/pantheon/gala/DesktopInterface",
+            "io.elementary.gala.DesktopIntegration", "/io/elementary/gala/DesktopIntegration",
             NONE, null,
             (obj, res) => {
                 try {
