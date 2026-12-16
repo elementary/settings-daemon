@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: extra\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-07 22:40+0000\n"
-"PO-Revision-Date: 2026-12-03 20:04+0000\n"
+"PO-Revision-Date: 2026-12-16 17:29+0000\n"
 "Last-Translator: Davit Yedigaryan <davit.yedigaryan.1993@gmail.com>\n"
 "Language-Team: Armenian <https://l10n.elementaryos.org/projects/desktop/"
 "settings-daemon/hy/>\n"
@@ -55,15 +55,15 @@ msgstr "Բարելավումներ՝"
 
 #: data/settings-daemon.metainfo.xml.in:39
 msgid "Add support for Reduced Motion and Contrast settings"
-msgstr ""
+msgstr "Ավելացվել է անիմացիայի և կոնտրաստի նվազեցման տարբերակների աջակցություն"
 
 #: data/settings-daemon.metainfo.xml.in:40
 msgid "Handle updates on systems that use Sysupdate"
-msgstr ""
+msgstr "Աջակցություն Sysupdate օգտագործող համակարգերի թարմացումների համար"
 
 #: data/settings-daemon.metainfo.xml.in:41
 msgid "Add a gsettings interface for accent color"
-msgstr ""
+msgstr "Ավելացված է gsettings ինտերֆեյս՝ շեշտադրման գույների համար"
 
 #: data/settings-daemon.metainfo.xml.in:42
 #: data/settings-daemon.metainfo.xml.in:55
