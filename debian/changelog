@@ -14,43 +14,43 @@ io.elementary.settings-daemon (8.5.0) noble; urgency=medium
 
   * Release 8.5.0 (#221)
 
- -- elementary, Inc. <builds@elementary.io>  Tue, 27 Jan 2026 16:22:47 +0000
+ -- elementary <builds@elementary.io>  Tue, 27 Jan 2026 16:22:47 +0000
 
 io.elementary.settings-daemon (8.4.0) noble; urgency=medium
 
   * Release 8.4.0 (#213)
 
- -- elementary, Inc. <builds@elementary.io>  Mon, 24 Nov 2025 19:01:32 +0000
+ -- elementary <builds@elementary.io>  Mon, 24 Nov 2025 19:01:32 +0000
 
 io.elementary.settings-daemon (8.3.1) noble; urgency=medium
 
   * Release 8.3.1 (#198)
 
- -- elementary, Inc. <builds@elementary.io>  Wed, 11 Jun 2025 20:58:45 +0000
+ -- elementary <builds@elementary.io>  Wed, 11 Jun 2025 20:58:45 +0000
 
 io.elementary.settings-daemon (8.3.0) noble; urgency=medium
 
   * Release 8.3.0 (#186)
 
- -- elementary, Inc. <builds@elementary.io>  Fri, 18 Apr 2025 16:08:31 +0000
+ -- elementary <builds@elementary.io>  Fri, 18 Apr 2025 16:08:31 +0000
 
 io.elementary.settings-daemon (8.2.0) noble; urgency=medium
 
   * Release 8.2.0 (#181)
 
- -- elementary, Inc. <builds@elementary.io>  Tue, 11 Feb 2025 19:34:30 +0000
+ -- elementary <builds@elementary.io>  Tue, 11 Feb 2025 19:34:30 +0000
 
 io.elementary.settings-daemon (8.1.1) noble; urgency=medium
 
   * Release 8.1.1 (#172)
 
- -- elementary, Inc. <builds@elementary.io>  Thu, 12 Dec 2024 23:04:25 +0000
+ -- elementary <builds@elementary.io>  Thu, 12 Dec 2024 23:04:25 +0000
 
 io.elementary.settings-daemon (8.1.0) noble; urgency=medium
 
   * Release 8.1.0 (#157)
 
- -- elementary, Inc. <builds@elementary.io>  Tue, 27 Aug 2024 21:45:24 +0000
+ -- elementary <builds@elementary.io>  Tue, 27 Aug 2024 21:45:24 +0000
 
 io.elementary.settings-daemon (8.0.0) noble; urgency=medium
 
@@ -74,7 +74,7 @@ io.elementary.settings-daemon (1.2.0) focal; urgency=medium
 
   * Release 1.2.0 (#53)
 
- -- elementary, Inc. <builds@elementary.io>  Wed, 18 May 2022 04:39:53 +0000
+ -- elementary <builds@elementary.io>  Wed, 18 May 2022 04:39:53 +0000
 
 io.elementary.settings-daemon (1.1.0) focal; urgency=medium
 
@@ -86,7 +86,7 @@ io.elementary.settings-daemon (1.0.0) focal; urgency=medium
 
   * no changes since last release.
 
- -- elementary, Inc. <builds@elementary.io>  Thu, 15 Jul 2021 23:30:25 +0000
+ -- elementary <builds@elementary.io>  Thu, 15 Jul 2021 23:30:25 +0000
 
 io.elementary.settings-daemon (1.0.0) focal; urgency=medium
 
